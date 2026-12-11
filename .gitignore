@@ -1,0 +1,12 @@
+# RRC bulk data / large extracts — never commit these
+*.dsv
+PDQ_DSV.zip
+d8_oil.dsv
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+well_id,well_name,county,model,qi_bbl_mo,Di_annual_pct,b,R2,EUR_Mbbl,NPV_at_70_MM,breakeven_oil,payout_month,econ_life_months
+42-329-30892,STATE UNIT A #31H,Midland,hyperbolic,25375,72.6,0.6,0.995,537.1,9.14,37.6,9,423
+42-330-34388,STATE UNIT B #32H,Martin,hyperbolic,11982,63.9,0.62,0.994,318.0,2.03,57.4,30,361
+42-331-32999,STATE UNIT C #37H,Reeves,hyperbolic,18956,77.9,0.68,0.986,396.0,4.44,48.1,16,420
+42-332-35810,STATE UNIT D #29H,Howard,hyperbolic,15473,68.2,1.08,0.982,694.1,8.26,39.1,17,479
+42-333-31558,STATE UNIT E #12H,Loving,hyperbolic,14405,55.3,0.68,0.988,526.2,6.63,42.4,17,479
